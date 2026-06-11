@@ -1,0 +1,6 @@
+sudo apt update && sudo apt upgrade -y
+sudo apt install openssh-server -y
+sudo systemctl start ssh
+sudo systemctl enable ssh
+sudo ufw allow ssh
+ip a
